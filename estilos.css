@@ -1,0 +1,154 @@
+/
+* {
+    box-sizing: border-box; /
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.contenedor-principal {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    width: 250px; 
+    background-color: #f8f8f8; 
+    border-right: 1px solid #ddd;
+    padding: 15px 0;
+}
+    
+.centrada {
+  display: block;       
+  margin: 0 auto;       
+  width: 200px;         
+}
+
+.logo {
+    color: #00bcd4; 
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+
+.menu-navegacion ul {
+    list-style: none; /* Quitar viñetas */
+}
+
+.menu-navegacion li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    border-left: 3px solid transparent; /* Para el efecto de borde activo */
+    font-size: 14px;
+}
+
+.menu-navegacion li a:hover {
+    background-color: #eee;
+    border-left: 3px solid #00bcd4; /* Borde al pasar el ratón */
+}
+
+
+.contenido-derecho {
+    flex-grow: 1; 
+    background-color: #fff;
+    padding: 20px;
+}
+
+.cabecera-superior {
+    height: 40px; /* Espacio para la cabecera oculta */
+    /* ... Puedes añadir más estilos aquí si necesitas */
+}
+
+.titulo-pagina h1 {
+    font-size: 24px;
+    font-weight: normal;
+    color: #00BFFF;
+    margin-bottom: 20px;
+}
+
+/* 5. ÁREA DE FILTRO (El recuadro azul claro) */
+.area-filtro {
+    background-color: #00b8e6; /* Fondo azul claro */
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.filtro-item label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.filtro-item select {
+    padding: 8px;   
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 300px; 
+}
+
+/* 6. TABLA DE RESULTADOS */
+.area-tabla {
+   
+}
+
+.tabla-controles-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.search-box input {
+    border: 1px solid #ccc  ;
+    padding: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el espacio entre celdas */
+    margin-top: 10px;
+}
+
+table thead {
+    background-color: #3f51b5; /* Fondo azul oscuro de la cabecera de la tabla */
+    color: white;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd; /* Bordes suaves */
+}
+
+.no-data {
+    text-align: center;
+    font-style: italic;
+    color: #999;
+}
+
+/* 7. PAGINACIÓN INFERIOR */
+.tabla-paginacion-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.botones-paginacion button {
+    padding: 5px 10px;
+    margin-left: 5px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+}
